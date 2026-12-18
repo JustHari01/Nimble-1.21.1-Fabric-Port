@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "snownee.nimble.mixin",
+  "plugin": "snownee.nimble.mixin.MixinPlugin",
+  "refmap": "nimble.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraAccess",
+    "EntityMixin",
+    "GameRendererMixin",
+    "MinecraftMixin",
+    "OptionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

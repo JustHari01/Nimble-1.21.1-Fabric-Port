@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nimble",
+  "version": "${version}",
+  "name": "Nimble (UNOFFICIAL)",
+  "description": "Perspective animation, Auto third person, Elytra camera roll",
+  "authors": [
+    "Snownee (original)",
+    "JustHari01 (port)"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Nimble-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Nimble-1.21.1-Fabric-Port/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "snownee.nimble.Nimble"
+    ],
+    "fabric-datagen": [
+      "snownee.nimble.NimbleDatagen"
+    ]
+  },
+  "mixins": [
+    "nimble.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "kiwi": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/rRBvGkz"
+      }
+    }
+  },
+  "icon": "assets/nimble/icon.png"
+}
