@@ -1,4 +1,4 @@
-# Nimble (UNOFFICIAL) — Fabric 1.21.1
+# Nimble (UNOFFICIAL) â€” Fabric 1.21.1
 
 Unofficial port of [Nimble by Snownee](https://github.com/Snownee/Nimble). The original adds smooth perspective transitions, automatic third-person views for mounts and elytra, and camera roll during flight.
 
